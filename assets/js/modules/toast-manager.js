@@ -43,11 +43,14 @@ const ToastManager = {
       <div class="toast-icon">
         <i class="fas fa-${icon}"></i>
       </div>
-      <div class="toast-message">${message}</div>
+      <div class="toast-message"></div>
       <button class="toast-close" aria-label="Cerrar notificación">
         <i class="fas fa-times"></i>
       </button>
     `;
+    
+    // Como texto y no como HTML: un mensaje nunca puede traer código.
+    toast.querySelector('.toast-message').textContent = message;
     
     // Agregar al contenedor
     const container = $('#toastContainer');
