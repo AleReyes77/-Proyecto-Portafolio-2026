@@ -1,4 +1,7 @@
 export class AppState {
+  // Avisos en pantalla. Sin esto, mostrar uno daba error y nunca se cerraba.
+  static toastQueue = [];
+
   constructor() {
     this._theme = localStorage.getItem('theme') || 
                   (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');

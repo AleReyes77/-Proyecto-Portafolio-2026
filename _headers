@@ -1,0 +1,9 @@
+# Cabeceras de seguridad para Netlify y Cloudflare Pages. En Vercel se usa vercel.json.
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/; font-src https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Cross-Origin-Opener-Policy: same-origin
